@@ -1,8 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.3.6",
-  "apk": "https://aka.doubaocdn.com/s/vSrhfTqJmH",
-  "sha256": "94e3195bea1a59433282e96ecb87269681e45aeee91ac4bc1dc86672e846afde",
-  "size": 50880856,
-  "notes": "v1.3.6：文章同步改为七条通道并发抢速（raw、gh-proxy、ghproxy.net、gcore/cdn.jsdelivr、gitmirror、statically），哪条先通用哪条，不再一条条排队等超时；同步失败不再记 6 小时冷却，下次开应用立刻重试；失败时显示「几个通道都不通」并可展开看每条通道的具体原因，成功时显示走的是哪条通道；APK 升级清单同样是五源比对。"
+  "versionCode": 12,
+  "versionName": "1.3.7",
+  "apk": "https://aka.doubaocdn.com/s/fnzQ4PdszQ",
+  "sha256": "1e0e86bcf1210f089baccd9fdf828a96fc4a324b1d8a8f4a0016250c22e6a057",
+  "size": 47314894,
+  "notes": "v1.3.7：内置上游 12-18 新文章（143 通天达地三才合一法、三天秘法玉清掌修复魂魄补充元气一例），共 1447 篇；同步通道加到十条（新增 testingcf / fastly / quantil 三个 jsDelivr 节点），连不上自动再试一回；修好 HTML <img> 写法的配图：以前被当成 <i> 标签误删、图全堆到文末，现在回到作者原文位置（196 篇受益）；清掉 36 张无引用旧图，包体缩到 45.1 MB。",
+  "message": "release v1.3.7 (versionCode 12)"
 }
